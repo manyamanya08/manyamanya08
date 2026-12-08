@@ -28,6 +28,7 @@
 - Backend Development
 - Artificial Intelligence
 - Open Source Contributions
+- Networking
 
 ### 🏆 Achievements & Experiences
 
