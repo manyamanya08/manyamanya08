@@ -1,4 +1,4 @@
- <h1 align="center">Hiii 👋, I'm Manya M.B</h1>
+ <h1 align="center">Hiiii 👋, I'm Manya M.B</h1>
 <h3 align="center">Computer Science Engineering Student | Aspiring Software Developer</h3>
 
 <p align="center">
